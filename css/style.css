@@ -14,6 +14,13 @@
     font-style: normal;
 }
 
+/** Picture-Scale */
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
 /** Colours Light-Mode */
 :root {
     --font-heading: 'Lora', serif;
@@ -47,9 +54,108 @@ body {
     line-height: 1.5;
 }
 
-/** Container-Zentrierung */
+/** Container-Center */
 .container {
     max-width: var(--global-max-width);
     margin: 0 auto;
     padding: 0 20px;
+}
+
+/** Header and Navigation*/
+.site-header {
+    padding: 20px 0;
+}
+
+.header-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.main-nav {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    font-family: var(--font-heading), sans-serif;
+    font-size: 1.5rem;
+    font-weight: 700;
+    text-decoration: none;
+    color: var(--text1);
+}
+.logo span {
+    color: var(--primary);
+}
+
+.nav-link {
+    font-family: var(--font-body), sans-serif;
+    text-decoration: none;
+    color: var(--text1);
+    font-weight: 500;
+}
+.nav-link:hover {
+    color: var(--primary);
+}
+
+.btn-theme {
+    font-family: var(--font-body), sans-serif;
+    background-color: transparent;
+    color: var(--primary);
+    border: 2px solid var(--primary);
+    padding: 8px 16px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+.btn-theme:hover {
+    background-color: var(--primary);
+    color: var(--primary-contrast);
+}
+
+/** Hero-Area */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 60px 20px;
+}
+.hero-text {
+    flex: 1;
+}
+
+.hero-text h1 {
+    font-family: var(--font-heading), serif;
+    font-size: 3rem;
+    color: var(--text1);
+    margin-bottom: 10px;
+    line-height: 1.1;
+}
+
+.hero-subtitle {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: var(--primary);
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.hero-description {
+    font-size: 1rem;
+    color: var(--text2);
+    line-height: 1.6;
+    max-width: 480px;
+}
+
+.hero-image {
+    flex: 1;
+}
+
+.hero-image img {
+    border-radius: 24px;
+    width: 100%;
+    object-fit: cover;
 }
