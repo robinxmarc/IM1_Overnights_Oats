@@ -1,8 +1,55 @@
+/** Heading Style */
 @font-face {
     font-family: Lora;
-    src: url("../fonts/Lora-VariableFont_wght.woff2");
+    src: url("../fonts/Lora-VariableFont_wght.woff2") format("woff2");
+    font-weight: 400 700;
+    font-style: normal;
 }
+
+/** Body Style */
 @font-face {
     font-family: Outfit;
-    src: url("../fonts/Outfit-VariableFont_wght.woff2");
+    src: url("../fonts/Outfit-VariableFont_wght.woff2") format("woff2");
+    font-weight: 100 900;
+    font-style: normal;
+}
+
+/** Colours Light-Mode */
+:root {
+    --font-heading: 'Lora', serif;
+    --font-body: 'Outfit', sans-serif;
+    --global-max-width: 1200px;
+
+    --primary: #D9365F;
+    --primary-contrast: #FFFFFF;
+    --background-1: #F0E4D3;
+    --background-2: #FFFFFF;
+    --text1: #262320;
+    --text2: #736E69;
+}
+
+/** Colours Dark-Mode */
+[data-theme="dark"] {
+    --primary: #E66787;
+    --primary-contrast: #FFFFFF;
+    --background-1: #1A1817;
+    --background-2: #2E2B29;
+    --text1: #F5F3F0;
+    --text2: #ADA8A3;
+}
+
+/* Body-Assignments */
+body {
+    font-family: var(--font-body), sans-serif;
+    background-color: var(--background-1);
+    color: var(--text1);
+    margin: 0;
+    line-height: 1.5;
+}
+
+/** Container-Zentrierung */
+.container {
+    max-width: var(--global-max-width);
+    margin: 0 auto;
+    padding: 0 20px;
 }
