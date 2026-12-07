@@ -159,3 +159,139 @@ body {
     width: 100%;
     object-fit: cover;
 }
+
+/** Recipe-Section (Zutaten & Zubereitung */
+.recipe-section {
+    display: flex;
+    gap: 60px;
+    padding: 40px 20px 80px 20px;
+    align-items: flex-start;
+}
+
+/* left-column: Ingredients-card */
+.ingredients-card {
+    flex: 0 0 380px;
+    background-color: var(--background-2);
+    border-radius: 24px;
+    padding: 32px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+}
+
+.ingredients-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+}
+
+.ingredients-header h2 {
+    font-family: var(--font-heading), serif;
+    color: var(--primary);
+    margin: 0;
+    font-size: 1.8rem;
+}
+
+/** Portion-Stepper */
+.portion-stepper {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.btn-stepper {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    border: none;
+    background-color: var(--primary);
+    color: var(--primary-contrast);
+    font-size: 1.2rem;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: transform 0.1s ease, opacity 0.2s ease;
+}
+.btn-stepper:hover {
+    opacity: 0.9;
+    transform: scale(1.05);
+}
+
+.portion-badge {
+    background-color: var(--primary);
+    color: var(--primary-contrast);
+    font-size: 0.85rem;
+    font-weight: 600;
+    padding: 6px 14px;
+    border-radius: 16px;
+}
+
+/** Ingredients-List*/
+.ingredients-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    }
+.ingredients-list li {
+    display: flex;
+    padding: 12px 0;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+    font-size: 0.95rem;
+}
+.ingredients-list li:last-child {
+    border-bottom: none;
+}
+.ingredients-list .amount {
+    font-weight: 700;
+    width: 90px;
+    flex-shrink: 0;
+    color: var(--text1);
+}
+.ingredients-list .ingredient {
+    color: var(--text1);
+    }
+
+/** right-column: Zubereitung */
+.instructions {
+    flex: 1;
+}
+.instructions h2 {
+    font-family: var(--font-heading), serif;
+    font-size: 2rem;
+    margin-top: 0;
+    margin-bottom: 24px;
+    color: var(--text1);
+}
+.instructions-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.instructions-list strong {
+    font-size: 1.1rem;
+    color: var(--text1);
+    display: block;
+    margin-bottom: 6px;
+}
+.instructions-list p {
+    margin: 0;
+    color: var(--text2);
+    line-height: 1.6;
+}
+
+/** Recipe-Tipp */
+.recipe-tip {
+    margin-top: 32px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(0, 0, 0, 0.08);
+}
+.recipe-tip h3 {
+    font-size: 1.1rem;
+    margin: 0 0 6px 0;
+    color: var(--text1);
+}
+.recipe-tip p {
+    margin: 0;
+    color: var(--text2);
+    line-height: 1.6;
+}
