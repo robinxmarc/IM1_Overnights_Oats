@@ -63,9 +63,10 @@ body {
 
 /** Header and Navigation*/
 .site-header {
+    background-color: var(--background-2);
     padding: 20px 0;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
 }
-
 .header-inner {
     display: flex;
     justify-content: space-between;
@@ -294,4 +295,22 @@ body {
     margin: 0;
     color: var(--text2);
     line-height: 1.6;
+}
+
+/** Footer */
+.site-footer {
+    background-color: var(--background-2);
+    padding: 24px 0;
+    margin-top: 60px;
+    border-top: 1px solid rgba(0, 0, 0, 0.05);
+}
+.footer-inner {
+    display: flex;
+    justify-content: flex-end;
+}
+.copyright {
+    margin: 0;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--primary);
 }
