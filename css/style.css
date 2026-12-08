@@ -15,7 +15,12 @@
 }
 
 /** Picture-Scale */
-img {
+.logo-image {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+.hero-image {
     max-width: 100%;
     height: auto;
     display: block;
@@ -251,6 +256,9 @@ body {
 .ingredients-list .ingredient {
     color: var(--text1);
     }
+.Haferflocken {
+    margin-left: 5px;
+}
 
 /** right-column: Zubereitung */
 .instructions {
